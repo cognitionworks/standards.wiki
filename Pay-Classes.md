@@ -1,4 +1,3 @@
-[Base Information](https://github.com/cognitionworks/standards/wiki/Pay-Grade-Base)
 # Base
 
 ## Full-Time
